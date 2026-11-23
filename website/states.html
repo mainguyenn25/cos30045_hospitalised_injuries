@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>States and territories · After the Crash</title>
+  <meta name="description" content="Road crash hospitalisations by state and territory, 2018–2021: cyclists, older patients and collisions with cars.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=Inter+Tight:wght@400;600;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%2323272b%27/%3E%3Cpath d=%27M16 4v6M16 13v6M16 22v6%27 stroke=%27%23f2c230%27 stroke-width=%273%27 stroke-linecap=%27round%27/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="top plain">
+    <header class="site-header">
+      <a class="logo" href="index.html">After the Crash</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span aria-hidden="true">+</span></button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="trends.html">Trends</a>
+        <a href="who.html">Who</a>
+        <a href="how-where.html">How &amp; where</a>
+        <a href="states.html" aria-current="page">States</a>
+        <a href="remote.html">Remote areas</a>
+        <a href="recommendations.html">Take action</a>
+        <a href="download.html">Data Download</a>
+      </nav>
+    </header>
+    <section class="page-hero">
+      <h1>States and territories</h1>
+      <p>Which kinds of crash are most common in each state and territory, 2018–2021. This shows where to act first.</p>
+    </section>
+  </div>
+
+  <main class="story">
+    <section class="chapter" id="cycling">
+      <h2>In the ACT, more than one in three patients is a cyclist</h2>
+      <p>Cyclists make up 37% of the ACT’s road crash hospitalisations, against 12% in the Northern Territory. Victoria and South Australia follow at 22% each. These are the places where separated bike lanes would reach the most injured riders.</p>
+      <figure class="chart" data-chart="stateRoadUser" aria-label="Stacked bars for each state and territory showing the share of hospitalisations by road user, sorted by cyclist share"></figure>
+      <p class="note">“Other” covers bus, van and heavy vehicle occupants, unknown road users, and small counts suppressed for privacy.</p>
+    </section>
+
+    <section class="chapter" id="older">
+      <h2>NSW and South Australia have the oldest patients</h2>
+      <p>One in six patients in NSW and South Australia is 65 or older (16%), and Tasmania is close behind. In the Northern Territory, with its younger population, it is one in twenty. These states are natural places to trial senior transport and driverless ride services.</p>
+      <figure class="chart" data-chart="stateAge" aria-label="Stacked bars for each state and territory showing the share of hospitalisations aged 75 and over, 65 to 74, and under 65"></figure>
+      <p class="note">Some ACT and NT counts for ages 75+ are suppressed for privacy, so their older share is slightly understated.</p>
+    </section>
+
+    <section class="chapter" id="cars">
+      <h2>Victoria has the most collisions with cars</h2>
+      <p>Nearly half of Victoria’s patients (47%) collided with a car or van. In the Northern Territory the most common crash involves no other vehicle at all (43%), which points to road design and long distances rather than traffic.</p>
+      <figure class="chart" data-chart="stateHit" aria-label="Stacked bars for each state and territory showing what injured road users collided with, sorted by the share involving a car or van"></figure>
+      <p class="note">2018–2021 only: NSW (from 2017) and Victoria (from 2012) changed how they count, so earlier years are not comparable. We compare shares, not counts, because the states differ greatly in population. Without population figures we cannot say which state is most dangerous per person.</p>
+    </section>
+
+    <div class="chapter next"><a class="btn" href="remote.html">Next: Remote communities</a></div>
+  </main>
+
+  <footer class="site-footer"><p>© 2026 · COS30045 Data Visualisation · Data: BITRE</p></footer>
+  <div class="tooltip" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/lib/d3.v7.min.js"></script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

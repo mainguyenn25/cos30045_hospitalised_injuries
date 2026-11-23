@@ -135,6 +135,11 @@ main.story { position: relative; padding: 0 1rem 4rem; }
 .chapter p { margin: 0 0 1.25rem; }
 .next { padding-top: 2rem; }
 .note { font-size: 0.95rem; color: var(--ink-2); }
+/* Take action page: evidence list and the recommendation it leads to */
+.chapter > .evidence { max-width: var(--text-col); padding-left: 1.2rem; margin: 0 0 1.25rem; }
+.evidence li { margin-bottom: 0.6rem; }
+.evidence a { font: 500 0.78rem/1 var(--mono); white-space: nowrap; margin-left: 0.25rem; }
+.chapter > .action { max-width: var(--text-col); background: var(--surface); border-left: 4px solid var(--lane); padding: 1rem 1.25rem; border-radius: 0 8px 8px 0; }
 .about ul { padding-left: 1.2rem; color: var(--ink-2); font-size: 1rem; }
 .about li { margin-bottom: 0.5rem; }
 

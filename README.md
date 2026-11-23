@@ -16,6 +16,8 @@ The charts load CSV files, which browsers block when a page is opened straight f
 3. Open <http://localhost:8000> in your browser.
 4. Press `Ctrl+C` in the terminal to stop the server.
 
+**Getting "Error code: 404" at localhost:8000?** You ran the command from inside `website/`. Either `cd ..` and run it again, or stay in `website/` and run `python3 -m http.server 8000` without `--directory website`.
+
 **"Address already in use" or a different site shows up?** Something else is using port 8000. Pick another number in both places, e.g. `python3 -m http.server 8080 --directory website` and <http://localhost:8080>.
 
 **Using VS Code instead?** Install the *Live Server* extension, open `website/index.html`, and click **Go Live** in the status bar.
@@ -32,6 +34,9 @@ The charts load CSV files, which browsers block when a page is opened straight f
 | Trends | `trends.html` | Yearly trend, road users indexed to 2011, change by age | `by_year`, `year_road_user`, `year_age` |
 | Who | `who.html` | Age and sex pyramid, share of cases vs deaths by age | `age_sex` |
 | How & where | `how-where.html` | Road users bubble chart, what they hit, remoteness | `road_user`, `road_user_counterparty`, `remoteness` |
+| States | `states.html` | Road user, age 65+ and what they hit, by state (2018–2021 shares) | `state_road_user`, `state_age`, `state_counterparty` |
+| Remote areas | `remote.html` | First Nations vs Non-Indigenous: remoteness, road user, what they hit, age | `fn_remoteness`, `fn_road_user`, `fn_counterparty`, `fn_age` |
+| Take action | `recommendations.html` | Recommendations linked to the charts, and the data's limits | — |
 | Data Download | `download.html` | Download links for every CSV and source workbook | all |
 
 ## Folder layout

@@ -21,6 +21,9 @@
         <a href="trends.html">Trends</a>
         <a href="who.html">Who</a>
         <a href="how-where.html">How &amp; where</a>
+        <a href="states.html">States</a>
+        <a href="remote.html">Remote areas</a>
+        <a href="recommendations.html">Take action</a>
         <a href="download.html" aria-current="page">Data Download</a>
       </nav>
     </header>
@@ -44,6 +47,13 @@
             <tr><td><code>road_user.csv</code></td><td>Cases, deaths, bed days and death rate per road user group</td><td>How &amp; where</td><td>12</td><td><a href="data/road_user.csv" download>Download</a></td></tr>
             <tr><td><code>road_user_counterparty.csv</code></td><td>What each road user collided with, as a share of cases and deaths</td><td>How &amp; where</td><td>18</td><td><a href="data/road_user_counterparty.csv" download>Download</a></td></tr>
             <tr><td><code>remoteness.csv</code></td><td>Cases, deaths, days per case and death rate by remoteness area</td><td>How &amp; where</td><td>4</td><td><a href="data/remoteness.csv" download>Download</a></td></tr>
+            <tr><td><code>state_road_user.csv</code></td><td>Hospitalisations per year, state and road user group (5 groups)</td><td>States</td><td>440</td><td><a href="data/state_road_user.csv" download>Download</a></td></tr>
+            <tr><td><code>state_age.csv</code></td><td>Hospitalisations per year, state and age group</td><td>States</td><td>616</td><td><a href="data/state_age.csv" download>Download</a></td></tr>
+            <tr><td><code>state_counterparty.csv</code></td><td>Hospitalisations per year, state and what was hit</td><td>States</td><td>352</td><td><a href="data/state_counterparty.csv" download>Download</a></td></tr>
+            <tr><td><code>fn_remoteness.csv</code></td><td>Hospitalisations per year by First Nations status and remoteness area</td><td>Remote areas</td><td>66</td><td><a href="data/fn_remoteness.csv" download>Download</a></td></tr>
+            <tr><td><code>fn_road_user.csv</code></td><td>Hospitalisations per year by First Nations status and road user</td><td>Remote areas</td><td>176</td><td><a href="data/fn_road_user.csv" download>Download</a></td></tr>
+            <tr><td><code>fn_counterparty.csv</code></td><td>Hospitalisations per year by First Nations status and what was hit</td><td>Remote areas</td><td>88</td><td><a href="data/fn_counterparty.csv" download>Download</a></td></tr>
+            <tr><td><code>fn_age.csv</code></td><td>Hospitalisations per year by First Nations status and age group</td><td>Remote areas</td><td>132</td><td><a href="data/fn_age.csv" download>Download</a></td></tr>
           </tbody>
         </table>
       </div>
@@ -65,6 +75,7 @@
         <li>Only cases coded as traffic crashes are included.</li>
         <li>All figures are counts. Groups differ in population size, so a larger count does not mean a higher risk per person.</li>
         <li>“Died” means died during the hospital admission, not at the crash scene.</li>
+        <li>Blank cells in the state and First Nations files are small counts suppressed for privacy (“n.p.” in the source); they mean “not published”, not zero.</li>
         <li>Hospital cases include people who later died; “hospitalisations” in the headline exclude them, matching BITRE’s published totals.</li>
       </ul>
     </section>

@@ -17,3 +17,19 @@ Every branch starts the same way: Excel Reader (sheet `raw`) → Row Filter (`Ca
 The 4 measures are `Count of cases`, `Died_cases`, `Hospitalisations` and `Bed days`. In CSV Writer, write the column header and leave out row IDs.
 
 Checks: Hospitalisations across `by_year.csv` add up to 410,884, and Died_cases to 2,129. In `age_sex.csv`, the 75+ row has Male+Count of cases = 12,967.
+
+## State and First Nations files
+
+These come from two more BITRE workbooks. Their `raw` sheets hold five tables side by side, so each KNIME branch reads one table with Excel Reader (Range by column and row; header row 2), then String to Number (`n.p.` → missing), Column Renamer and GroupBy (Sum). Blank cells are counts suppressed for privacy, not zeros.
+
+| File | Page | Source columns | Columns |
+|---|---|---|---|
+| `state_road_user.csv` | States | state workbook, H–N; Rule Engine groups road users into Car, Motorcyclist, Cyclist, Pedestrian, Other (incl. suppressed) | calendar year, road user, state, hospitalisation, bed days excluding died |
+| `state_age.csv` | States | state workbook, X–AD (`8-16` written as `08-16` for sorting) | calendar year, age group, state, hospitalisation, bed_days_ex_died |
+| `state_counterparty.csv` | States | state workbook, AF–AL; Rule Engine → Car/van, Fixed object, No other vehicle, Other | calendar year, counterparty, state, hospitalisation, bed_days_ex_died |
+| `fn_remoteness.csv` | Remote areas | First Nations workbook, Y–AE | Calendar year, First Nations status, ABS remoteness area, Hospitalisations, Bed days |
+| `fn_road_user.csv` | Remote areas | First Nations workbook, I–O | Calendar year, First Nations status, Road user, Hospitalisations, Bed days |
+| `fn_counterparty.csv` | Remote areas | First Nations workbook, AG–AM | Calendar year, First Nations status, Counterparty, Hospitalisations, Bed days |
+| `fn_age.csv` | Remote areas | First Nations workbook, A–G | Calendar year, First Nations status, Age group, Hospitalisations, Bed days |
+
+The States charts use 2018–2021 only, because NSW (2017) and Victoria (2012) changed how they count. Checks: `state_road_user.csv` totals 402,643 and 2011 NSW Car = 5,285; `fn_age.csv` 2011 First Nations rows add up to 1,167.

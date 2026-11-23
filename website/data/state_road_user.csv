@@ -1,0 +1,441 @@
+"calendar year","road user","state","hospitalisation","bed days excluding died"
+2011,"Car","ACT",198,923
+2011,"Car","NSW",5285,23686
+2011,"Car","NT",209,1515
+2011,"Car","Qld",2768,12970
+2011,"Car","SA",1255,5975
+2011,"Car","Tas",225,1575
+2011,"Car","Vic",4861,17151
+2011,"Car","WA",1616,8277
+2011,"Cyclist","ACT",149,429
+2011,"Cyclist","NSW",1487,4222
+2011,"Cyclist","NT",62,189
+2011,"Cyclist","Qld",955,2841
+2011,"Cyclist","SA",379,1319
+2011,"Cyclist","Tas",73,174
+2011,"Cyclist","Vic",1687,4174
+2011,"Cyclist","WA",530,1685
+2011,"Motorcyclist","ACT",144,649
+2011,"Motorcyclist","NSW",2393,11863
+2011,"Motorcyclist","NT",106,708
+2011,"Motorcyclist","Qld",1781,8354
+2011,"Motorcyclist","SA",460,2798
+2011,"Motorcyclist","Tas",129,855
+2011,"Motorcyclist","Vic",1622,6525
+2011,"Motorcyclist","WA",867,5545
+2011,"Other (incl. suppressed)","ACT",,
+2011,"Other (incl. suppressed)","NSW",486,2233
+2011,"Other (incl. suppressed)","NT",31,124
+2011,"Other (incl. suppressed)","Qld",375,1685
+2011,"Other (incl. suppressed)","SA",53,192
+2011,"Other (incl. suppressed)","Tas",,
+2011,"Other (incl. suppressed)","Vic",417,1397
+2011,"Other (incl. suppressed)","WA",168,1068
+2011,"Pedestrian","ACT",30,459
+2011,"Pedestrian","NSW",967,8340
+2011,"Pedestrian","NT",44,453
+2011,"Pedestrian","Qld",443,2683
+2011,"Pedestrian","SA",176,1632
+2011,"Pedestrian","Tas",45,347
+2011,"Pedestrian","Vic",739,4677
+2011,"Pedestrian","WA",261,1910
+2012,"Car","ACT",237,991
+2012,"Car","NSW",5423,22444
+2012,"Car","NT",247,1358
+2012,"Car","Qld",3199,14240
+2012,"Car","SA",1133,6579
+2012,"Car","Tas",245,1520
+2012,"Car","Vic",4062,14857
+2012,"Car","WA",1568,8384
+2012,"Cyclist","ACT",173,527
+2012,"Cyclist","NSW",1667,4631
+2012,"Cyclist","NT",45,184
+2012,"Cyclist","Qld",1054,3053
+2012,"Cyclist","SA",401,1471
+2012,"Cyclist","Tas",91,200
+2012,"Cyclist","Vic",1530,3865
+2012,"Cyclist","WA",587,1569
+2012,"Motorcyclist","ACT",144,523
+2012,"Motorcyclist","NSW",2626,12860
+2012,"Motorcyclist","NT",118,660
+2012,"Motorcyclist","Qld",1776,8547
+2012,"Motorcyclist","SA",451,2479
+2012,"Motorcyclist","Tas",124,618
+2012,"Motorcyclist","Vic",1505,6109
+2012,"Motorcyclist","WA",909,5388
+2012,"Other (incl. suppressed)","ACT",11,22
+2012,"Other (incl. suppressed)","NSW",450,2238
+2012,"Other (incl. suppressed)","NT",20,107
+2012,"Other (incl. suppressed)","Qld",368,1724
+2012,"Other (incl. suppressed)","SA",110,305
+2012,"Other (incl. suppressed)","Tas",7,10
+2012,"Other (incl. suppressed)","Vic",326,1569
+2012,"Other (incl. suppressed)","WA",187,909
+2012,"Pedestrian","ACT",27,162
+2012,"Pedestrian","NSW",955,7785
+2012,"Pedestrian","NT",51,579
+2012,"Pedestrian","Qld",416,2850
+2012,"Pedestrian","SA",196,1515
+2012,"Pedestrian","Tas",51,434
+2012,"Pedestrian","Vic",675,3845
+2012,"Pedestrian","WA",242,1649
+2013,"Car","ACT",212,945
+2013,"Car","NSW",5585,20913
+2013,"Car","NT",296,1820
+2013,"Car","Qld",3658,12494
+2013,"Car","SA",1106,5513
+2013,"Car","Tas",265,1348
+2013,"Car","Vic",3689,13552
+2013,"Car","WA",1452,7082
+2013,"Cyclist","ACT",174,475
+2013,"Cyclist","NSW",1835,4961
+2013,"Cyclist","NT",70,251
+2013,"Cyclist","Qld",1321,3517
+2013,"Cyclist","SA",400,1412
+2013,"Cyclist","Tas",94,298
+2013,"Cyclist","Vic",1583,3944
+2013,"Cyclist","WA",675,2203
+2013,"Motorcyclist","ACT",137,611
+2013,"Motorcyclist","NSW",2570,12130
+2013,"Motorcyclist","NT",121,952
+2013,"Motorcyclist","Qld",2047,8925
+2013,"Motorcyclist","SA",455,2718
+2013,"Motorcyclist","Tas",149,628
+2013,"Motorcyclist","Vic",1521,5998
+2013,"Motorcyclist","WA",958,5298
+2013,"Other (incl. suppressed)","ACT",5,42
+2013,"Other (incl. suppressed)","NSW",438,2216
+2013,"Other (incl. suppressed)","NT",6,59
+2013,"Other (incl. suppressed)","Qld",395,1637
+2013,"Other (incl. suppressed)","SA",88,431
+2013,"Other (incl. suppressed)","Tas",9,81
+2013,"Other (incl. suppressed)","Vic",318,1501
+2013,"Other (incl. suppressed)","WA",145,947
+2013,"Pedestrian","ACT",33,357
+2013,"Pedestrian","NSW",993,6819
+2013,"Pedestrian","NT",42,432
+2013,"Pedestrian","Qld",400,2446
+2013,"Pedestrian","SA",172,1497
+2013,"Pedestrian","Tas",43,483
+2013,"Pedestrian","Vic",673,4071
+2013,"Pedestrian","WA",245,1696
+2014,"Car","ACT",232,943
+2014,"Car","NSW",5319,20508
+2014,"Car","NT",276,1331
+2014,"Car","Qld",3580,12875
+2014,"Car","SA",1066,5217
+2014,"Car","Tas",261,1381
+2014,"Car","Vic",4070,13176
+2014,"Car","WA",1282,7032
+2014,"Cyclist","ACT",179,430
+2014,"Cyclist","NSW",1902,4999
+2014,"Cyclist","NT",65,170
+2014,"Cyclist","Qld",1333,3497
+2014,"Cyclist","SA",494,1508
+2014,"Cyclist","Tas",111,357
+2014,"Cyclist","Vic",1819,4236
+2014,"Cyclist","WA",657,2026
+2014,"Motorcyclist","ACT",102,523
+2014,"Motorcyclist","NSW",2636,11079
+2014,"Motorcyclist","NT",150,898
+2014,"Motorcyclist","Qld",2070,8517
+2014,"Motorcyclist","SA",557,2370
+2014,"Motorcyclist","Tas",204,787
+2014,"Motorcyclist","Vic",1654,6257
+2014,"Motorcyclist","WA",865,5326
+2014,"Other (incl. suppressed)","ACT",,
+2014,"Other (incl. suppressed)","NSW",456,2169
+2014,"Other (incl. suppressed)","NT",12,94
+2014,"Other (incl. suppressed)","Qld",370,1750
+2014,"Other (incl. suppressed)","SA",85,262
+2014,"Other (incl. suppressed)","Tas",9,20
+2014,"Other (incl. suppressed)","Vic",337,1615
+2014,"Other (incl. suppressed)","WA",152,623
+2014,"Pedestrian","ACT",20,111
+2014,"Pedestrian","NSW",1000,7285
+2014,"Pedestrian","NT",59,418
+2014,"Pedestrian","Qld",372,2377
+2014,"Pedestrian","SA",162,1721
+2014,"Pedestrian","Tas",45,284
+2014,"Pedestrian","Vic",643,3741
+2014,"Pedestrian","WA",198,1582
+2015,"Car","ACT",275,1163
+2015,"Car","NSW",5428,25378
+2015,"Car","NT",335,1607
+2015,"Car","Qld",4013,15668
+2015,"Car","SA",1193,5571
+2015,"Car","Tas",325,1674
+2015,"Car","Vic",4558,25027
+2015,"Car","WA",1372,8942
+2015,"Cyclist","ACT",222,665
+2015,"Cyclist","NSW",1793,4896
+2015,"Cyclist","NT",81,213
+2015,"Cyclist","Qld",1378,3660
+2015,"Cyclist","SA",517,1342
+2015,"Cyclist","Tas",93,344
+2015,"Cyclist","Vic",1894,5517
+2015,"Cyclist","WA",621,1963
+2015,"Motorcyclist","ACT",145,703
+2015,"Motorcyclist","NSW",2459,13849
+2015,"Motorcyclist","NT",169,764
+2015,"Motorcyclist","Qld",2144,10155
+2015,"Motorcyclist","SA",549,3009
+2015,"Motorcyclist","Tas",197,809
+2015,"Motorcyclist","Vic",1694,9946
+2015,"Motorcyclist","WA",842,5135
+2015,"Other (incl. suppressed)","ACT",18,57
+2015,"Other (incl. suppressed)","NSW",453,2830
+2015,"Other (incl. suppressed)","NT",19,72
+2015,"Other (incl. suppressed)","Qld",344,1962
+2015,"Other (incl. suppressed)","SA",67,267
+2015,"Other (incl. suppressed)","Tas",17,98
+2015,"Other (incl. suppressed)","Vic",352,1933
+2015,"Other (incl. suppressed)","WA",124,615
+2015,"Pedestrian","ACT",27,260
+2015,"Pedestrian","NSW",951,7378
+2015,"Pedestrian","NT",71,702
+2015,"Pedestrian","Qld",427,2825
+2015,"Pedestrian","SA",121,922
+2015,"Pedestrian","Tas",35,450
+2015,"Pedestrian","Vic",700,7649
+2015,"Pedestrian","WA",204,1714
+2016,"Car","ACT",250,1163
+2016,"Car","NSW",5639,25633
+2016,"Car","NT",374,1821
+2016,"Car","Qld",4260,17819
+2016,"Car","SA",1292,6641
+2016,"Car","Tas",310,2040
+2016,"Car","Vic",5324,33708
+2016,"Car","WA",1252,10058
+2016,"Cyclist","ACT",215,513
+2016,"Cyclist","NSW",1775,5258
+2016,"Cyclist","NT",70,171
+2016,"Cyclist","Qld",1442,3920
+2016,"Cyclist","SA",527,1417
+2016,"Cyclist","Tas",96,176
+2016,"Cyclist","Vic",2008,6608
+2016,"Cyclist","WA",652,2264
+2016,"Motorcyclist","ACT",147,627
+2016,"Motorcyclist","NSW",2648,16375
+2016,"Motorcyclist","NT",151,720
+2016,"Motorcyclist","Qld",2159,12016
+2016,"Motorcyclist","SA",546,2902
+2016,"Motorcyclist","Tas",171,1096
+2016,"Motorcyclist","Vic",1806,12516
+2016,"Motorcyclist","WA",802,6338
+2016,"Other (incl. suppressed)","ACT",5,5
+2016,"Other (incl. suppressed)","NSW",448,2615
+2016,"Other (incl. suppressed)","NT",28,195
+2016,"Other (incl. suppressed)","Qld",386,2643
+2016,"Other (incl. suppressed)","SA",121,578
+2016,"Other (incl. suppressed)","Tas",28,384
+2016,"Other (incl. suppressed)","Vic",422,3827
+2016,"Other (incl. suppressed)","WA",159,1230
+2016,"Pedestrian","ACT",28,277
+2016,"Pedestrian","NSW",964,10468
+2016,"Pedestrian","NT",59,743
+2016,"Pedestrian","Qld",455,3419
+2016,"Pedestrian","SA",168,1657
+2016,"Pedestrian","Tas",41,213
+2016,"Pedestrian","Vic",800,11119
+2016,"Pedestrian","WA",166,2012
+2017,"Car","ACT",250,1199
+2017,"Car","NSW",5295,23955
+2017,"Car","NT",366,2091
+2017,"Car","Qld",4559,18461
+2017,"Car","SA",1151,6903
+2017,"Car","Tas",310,1854
+2017,"Car","Vic",5528,28924
+2017,"Car","WA",1277,9231
+2017,"Cyclist","ACT",211,609
+2017,"Cyclist","NSW",1791,6632
+2017,"Cyclist","NT",74,196
+2017,"Cyclist","Qld",1542,4061
+2017,"Cyclist","SA",469,1305
+2017,"Cyclist","Tas",107,626
+2017,"Cyclist","Vic",2089,6055
+2017,"Cyclist","WA",637,1746
+2017,"Motorcyclist","ACT",119,454
+2017,"Motorcyclist","NSW",2526,16369
+2017,"Motorcyclist","NT",149,881
+2017,"Motorcyclist","Qld",2208,11175
+2017,"Motorcyclist","SA",531,3244
+2017,"Motorcyclist","Tas",169,1044
+2017,"Motorcyclist","Vic",1979,13406
+2017,"Motorcyclist","WA",931,5439
+2017,"Other (incl. suppressed)","ACT",,
+2017,"Other (incl. suppressed)","NSW",475,2901
+2017,"Other (incl. suppressed)","NT",16,104
+2017,"Other (incl. suppressed)","Qld",386,2333
+2017,"Other (incl. suppressed)","SA",116,776
+2017,"Other (incl. suppressed)","Tas",13,118
+2017,"Other (incl. suppressed)","Vic",412,2832
+2017,"Other (incl. suppressed)","WA",156,868
+2017,"Pedestrian","ACT",34,291
+2017,"Pedestrian","NSW",929,9657
+2017,"Pedestrian","NT",79,634
+2017,"Pedestrian","Qld",439,3834
+2017,"Pedestrian","SA",127,1551
+2017,"Pedestrian","Tas",34,313
+2017,"Pedestrian","Vic",786,12837
+2017,"Pedestrian","WA",194,1876
+2018,"Car","ACT",287,1210
+2018,"Car","NSW",4469,26020
+2018,"Car","NT",488,3073
+2018,"Car","Qld",4823,18616
+2018,"Car","SA",1190,5760
+2018,"Car","Tas",404,2258
+2018,"Car","Vic",6099,31404
+2018,"Car","WA",1485,6987
+2018,"Cyclist","ACT",217,399
+2018,"Cyclist","NSW",1681,5765
+2018,"Cyclist","NT",71,244
+2018,"Cyclist","Qld",1408,4045
+2018,"Cyclist","SA",496,1716
+2018,"Cyclist","Tas",109,340
+2018,"Cyclist","Vic",2144,6179
+2018,"Cyclist","WA",665,1678
+2018,"Motorcyclist","ACT",161,1023
+2018,"Motorcyclist","NSW",2347,14941
+2018,"Motorcyclist","NT",169,1028
+2018,"Motorcyclist","Qld",2320,10780
+2018,"Motorcyclist","SA",559,3160
+2018,"Motorcyclist","Tas",171,936
+2018,"Motorcyclist","Vic",1944,14361
+2018,"Motorcyclist","WA",788,4155
+2018,"Other (incl. suppressed)","ACT",9,41
+2018,"Other (incl. suppressed)","NSW",474,3482
+2018,"Other (incl. suppressed)","NT",14,198
+2018,"Other (incl. suppressed)","Qld",400,2290
+2018,"Other (incl. suppressed)","SA",88,687
+2018,"Other (incl. suppressed)","Tas",28,259
+2018,"Other (incl. suppressed)","Vic",436,3092
+2018,"Other (incl. suppressed)","WA",147,672
+2018,"Pedestrian","ACT",24,228
+2018,"Pedestrian","NSW",823,9316
+2018,"Pedestrian","NT",73,584
+2018,"Pedestrian","Qld",430,3108
+2018,"Pedestrian","SA",148,1288
+2018,"Pedestrian","Tas",59,765
+2018,"Pedestrian","Vic",830,8808
+2018,"Pedestrian","WA",189,1588
+2019,"Car","ACT",279,1077
+2019,"Car","NSW",4397,26054
+2019,"Car","NT",347,1866
+2019,"Car","Qld",4829,17647
+2019,"Car","SA",1075,5062
+2019,"Car","Tas",344,1756
+2019,"Car","Vic",5996,28974
+2019,"Car","WA",1540,7575
+2019,"Cyclist","ACT",218,664
+2019,"Cyclist","NSW",1678,5724
+2019,"Cyclist","NT",84,420
+2019,"Cyclist","Qld",1531,4242
+2019,"Cyclist","SA",526,1563
+2019,"Cyclist","Tas",121,252
+2019,"Cyclist","Vic",2215,7341
+2019,"Cyclist","WA",735,2243
+2019,"Motorcyclist","ACT",136,908
+2019,"Motorcyclist","NSW",2565,16854
+2019,"Motorcyclist","NT",153,780
+2019,"Motorcyclist","Qld",2322,12608
+2019,"Motorcyclist","SA",562,2306
+2019,"Motorcyclist","Tas",148,1026
+2019,"Motorcyclist","Vic",1939,13405
+2019,"Motorcyclist","WA",886,5169
+2019,"Other (incl. suppressed)","ACT",,
+2019,"Other (incl. suppressed)","NSW",444,3690
+2019,"Other (incl. suppressed)","NT",24,270
+2019,"Other (incl. suppressed)","Qld",389,1974
+2019,"Other (incl. suppressed)","SA",90,416
+2019,"Other (incl. suppressed)","Tas",20,254
+2019,"Other (incl. suppressed)","Vic",427,2473
+2019,"Other (incl. suppressed)","WA",146,868
+2019,"Pedestrian","ACT",22,114
+2019,"Pedestrian","NSW",858,10676
+2019,"Pedestrian","NT",38,409
+2019,"Pedestrian","Qld",444,3718
+2019,"Pedestrian","SA",167,1342
+2019,"Pedestrian","Tas",53,508
+2019,"Pedestrian","Vic",815,8816
+2019,"Pedestrian","WA",227,1967
+2020,"Car","ACT",230,1251
+2020,"Car","NSW",3924,23971
+2020,"Car","NT",385,1815
+2020,"Car","Qld",4836,16554
+2020,"Car","SA",1089,5935
+2020,"Car","Tas",378,1939
+2020,"Car","Vic",4661,23007
+2020,"Car","WA",1498,8650
+2020,"Cyclist","ACT",223,512
+2020,"Cyclist","NSW",1950,7366
+2020,"Cyclist","NT",108,265
+2020,"Cyclist","Qld",1684,4710
+2020,"Cyclist","SA",593,1763
+2020,"Cyclist","Tas",133,335
+2020,"Cyclist","Vic",2645,6669
+2020,"Cyclist","WA",834,2464
+2020,"Motorcyclist","ACT",142,554
+2020,"Motorcyclist","NSW",2335,15262
+2020,"Motorcyclist","NT",195,647
+2020,"Motorcyclist","Qld",2447,11306
+2020,"Motorcyclist","SA",583,2964
+2020,"Motorcyclist","Tas",192,717
+2020,"Motorcyclist","Vic",1682,9858
+2020,"Motorcyclist","WA",949,5912
+2020,"Other (incl. suppressed)","ACT",12,115
+2020,"Other (incl. suppressed)","NSW",405,3057
+2020,"Other (incl. suppressed)","NT",29,129
+2020,"Other (incl. suppressed)","Qld",420,2248
+2020,"Other (incl. suppressed)","SA",107,388
+2020,"Other (incl. suppressed)","Tas",19,60
+2020,"Other (incl. suppressed)","Vic",338,2189
+2020,"Other (incl. suppressed)","WA",172,635
+2020,"Pedestrian","ACT",14,68
+2020,"Pedestrian","NSW",660,8715
+2020,"Pedestrian","NT",56,530
+2020,"Pedestrian","Qld",414,3032
+2020,"Pedestrian","SA",131,1130
+2020,"Pedestrian","Tas",36,286
+2020,"Pedestrian","Vic",558,6214
+2020,"Pedestrian","WA",183,1127
+2021,"Car","ACT",234,1037
+2021,"Car","NSW",3669,23489
+2021,"Car","NT",362,2518
+2021,"Car","Qld",5471,18802
+2021,"Car","SA",1231,5579
+2021,"Car","Tas",399,2749
+2021,"Car","Vic",5402,24726
+2021,"Car","WA",1579,9940
+2021,"Cyclist","ACT",333,964
+2021,"Cyclist","NSW",2042,7091
+2021,"Cyclist","NT",92,215
+2021,"Cyclist","Qld",1504,4776
+2021,"Cyclist","SA",577,1813
+2021,"Cyclist","Tas",118,687
+2021,"Cyclist","Vic",2695,7881
+2021,"Cyclist","WA",704,3024
+2021,"Motorcyclist","ACT",144,541
+2021,"Motorcyclist","NSW",2253,13985
+2021,"Motorcyclist","NT",157,640
+2021,"Motorcyclist","Qld",2598,12076
+2021,"Motorcyclist","SA",556,2594
+2021,"Motorcyclist","Tas",198,1116
+2021,"Motorcyclist","Vic",1967,11727
+2021,"Motorcyclist","WA",882,6581
+2021,"Other (incl. suppressed)","ACT",,
+2021,"Other (incl. suppressed)","NSW",390,2793
+2021,"Other (incl. suppressed)","NT",22,149
+2021,"Other (incl. suppressed)","Qld",426,2044
+2021,"Other (incl. suppressed)","SA",96,356
+2021,"Other (incl. suppressed)","Tas",21,58
+2021,"Other (incl. suppressed)","Vic",384,3043
+2021,"Other (incl. suppressed)","WA",183,940
+2021,"Pedestrian","ACT",22,190
+2021,"Pedestrian","NSW",649,7740
+2021,"Pedestrian","NT",58,383
+2021,"Pedestrian","Qld",448,3191
+2021,"Pedestrian","SA",172,1510
+2021,"Pedestrian","Tas",46,202
+2021,"Pedestrian","Vic",682,7322
+2021,"Pedestrian","WA",220,1803
