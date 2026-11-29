@@ -1,0 +1,29 @@
+"Road user","Age group","Count of cases","Died_cases","Died %"
+"Car driver","0-7",29,0,0.0
+"Car driver","8-16",528,3,0.57
+"Car driver","17-25",27061,106,0.39
+"Car driver","26-39",28525,94,0.33
+"Car driver","40-64",34773,144,0.41
+"Car driver","65-74",9184,68,0.74
+"Car driver","75+",10063,229,2.28
+"Motorcyclist","0-7",314,0,0.0
+"Motorcyclist","8-16",4054,5,0.12
+"Motorcyclist","17-25",18941,58,0.31
+"Motorcyclist","26-39",21413,81,0.38
+"Motorcyclist","40-64",27284,126,0.46
+"Motorcyclist","65-74",2344,23,0.98
+"Motorcyclist","75+",711,13,1.83
+"Pedal cyclist","0-7",1824,2,0.11
+"Pedal cyclist","8-16",8348,6,0.07
+"Pedal cyclist","17-25",6640,8,0.12
+"Pedal cyclist","26-39",13523,11,0.08
+"Pedal cyclist","40-64",23689,49,0.21
+"Pedal cyclist","65-74",3694,21,0.57
+"Pedal cyclist","75+",1263,17,1.35
+"Pedestrian","0-7",1247,20,1.6
+"Pedestrian","8-16",2703,18,0.67
+"Pedestrian","17-25",4199,63,1.5
+"Pedestrian","26-39",4541,49,1.08
+"Pedestrian","40-64",6228,110,1.77
+"Pedestrian","65-74",2371,73,3.08
+"Pedestrian","75+",3344,205,6.13
