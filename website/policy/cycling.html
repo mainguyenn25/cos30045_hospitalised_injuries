@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cycling · Policy brief · After the Crash</title>
+  <meta name="description" content="Cyclist hospitalisations are rising fastest, and crashes with cars cause half of cyclist deaths.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=Inter+Tight:wght@400;600;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%2323272b%27/%3E%3Cpath d=%27M16 4v6M16 13v6M16 22v6%27 stroke=%27%23f2c230%27 stroke-width=%273%27 stroke-linecap=%27round%27/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div class="top plain">
+    <header class="site-header">
+      <a class="logo" href="index.html">After the Crash <small class="sub-logo">Policy brief</small></a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span aria-hidden="true">+</span></button>
+      <nav class="site-nav" id="site-nav" aria-label="Policy brief">
+        <a href="index.html">Brief</a>
+        <a href="older-walking.html">Older people &amp; walking</a>
+        <a href="cycling.html" aria-current="page">Cycling</a>
+        <a href="regional.html">Regional &amp; remote</a>
+        <a href="../index.html">Full analysis</a>
+      </nav>
+    </header>
+    <section class="page-hero">
+      <h1>Cycling</h1>
+      <p>The fastest-growing group of injured road users, and what turns a cycling crash into a death.</p>
+    </section>
+  </div>
+
+  <main class="story">
+    <section class="chapter" id="growth">
+      <h2>Cycling injuries rose 51% in a decade</h2>
+      <p>Each line starts at 100 in 2011, so growth is comparable across groups of very different size. Cyclist hospitalisations grew faster than any other road user's, and jumped during the 2020 lockdowns.</p>
+      <div class="legend" data-legend="indexLines"></div>
+      <figure class="chart" data-chart="indexLines" aria-label="Line chart of hospitalisations indexed to 2011 for five road user groups"></figure>
+      <p class="note">Counts, not rates per person or per trip. Some of the rise may simply be more people cycling.</p>
+    </section>
+
+    <section class="chapter" id="death-rate">
+      <h2>Few cyclists die in hospital</h2>
+      <p>Cyclists have the lowest in-hospital death rate of any road user (0.16%) and the shortest stays. The case for action is the fast-rising number of injuries, not the death rate. Pedestrians, by contrast, are few but the most likely to die.</p>
+      <figure class="chart" data-chart="bubble" aria-label="Bubble chart of road user groups: hospital cases against percentage who died, bubble size showing average days in hospital"></figure>
+    </section>
+
+    <section class="chapter" id="cars">
+      <h2>When a car is involved, cyclists die</h2>
+      <p>Most cyclists are hurt in crashes involving no one else. But crashes with a car or van are 21% of cyclist injuries and half of cyclist deaths in hospital.</p>
+      <figure class="chart" data-chart="hit" aria-label="Stacked bars for car drivers, motorcyclists, pedal cyclists and pedestrians, comparing what they hit in injury cases with what they hit in deaths"></figure>
+      <p class="note">Cyclist deaths are a small number (124 across 2011–2021), so these shares can move with a few cases.</p>
+    </section>
+
+    <section class="chapter" id="states">
+      <h2>Cyclists are 37% of patients in the ACT</h2>
+      <p>Cyclists make up 37% of the ACT's road crash hospitalisations, against 12% in the Northern Territory. Victoria and South Australia follow at 22% each.</p>
+      <figure class="chart" data-chart="stateRoadUser" aria-label="Stacked bars for each state and territory showing the share of hospitalisations by road user, sorted by cyclist share"></figure>
+      <p class="note">2018–2021 shares, not rates per person: a high share can mean more people cycle there, not that cycling is more dangerous. “Other” covers bus, van and heavy vehicle occupants, unknown road users, and small counts suppressed for privacy.</p>
+    </section>
+
+    <section class="chapter" id="options">
+      <h2>Policy options</h2>
+      <p class="action"><strong>Separate bikes from cars.</strong> Build separated bike lanes on the busiest car routes, starting in the ACT, Victoria and South Australia, where cyclists make up the largest share of patients.</p>
+      <p class="action"><strong>Collect exposure data.</strong> Count how many trips and kilometres people cycle, so future reports can give a risk per trip rather than a count.</p>
+      <p class="note">Policy options are informed by the data; the data cannot show whether they will work. Evaluate any pilot before scaling it.</p>
+    </section>
+
+    <div class="chapter next"><a class="btn" href="regional.html">Next: Regional and remote</a></div>
+  </main>
+
+  <footer class="site-footer"><p>© 2026 · COS30045 Data Visualisation · Data: BITRE · A policy selection from the <a href="../index.html">full analysis</a></p></footer>
+  <div class="tooltip" role="status" aria-live="polite" hidden></div>
+
+  <script src="../js/lib/d3.v7.min.js"></script>
+  <script type="module" src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Regional and remote · Policy brief · After the Crash</title>
+  <meta name="description" content="Regional crashes are more severe, and First Nations patients are far more likely to live remotely.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=Inter+Tight:wght@400;600;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%2323272b%27/%3E%3Cpath d=%27M16 4v6M16 13v6M16 22v6%27 stroke=%27%23f2c230%27 stroke-width=%273%27 stroke-linecap=%27round%27/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div class="top plain">
+    <header class="site-header">
+      <a class="logo" href="index.html">After the Crash <small class="sub-logo">Policy brief</small></a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span aria-hidden="true">+</span></button>
+      <nav class="site-nav" id="site-nav" aria-label="Policy brief">
+        <a href="index.html">Brief</a>
+        <a href="older-walking.html">Older people &amp; walking</a>
+        <a href="cycling.html">Cycling</a>
+        <a href="regional.html" aria-current="page">Regional &amp; remote</a>
+        <a href="../index.html">Full analysis</a>
+      </nav>
+    </header>
+    <section class="page-hero">
+      <h1>Regional and remote</h1>
+      <p>Where crashes are most severe, and why remote roads matter for First Nations communities.</p>
+    </section>
+  </div>
+
+  <main class="story">
+    <section class="chapter" id="severity">
+      <h2>Regional crashes are more severe</h2>
+      <p>Two in three cases come from major cities, but a regional crash keeps the patient in hospital longer (5.5 days against 4.6) and is more likely to end in death (0.58% against 0.47%). Remote patients also stay longer, but die in hospital at about the city rate.</p>
+      <figure class="chart" data-chart="remoteness" aria-label="Two bar charts by remoteness area: average days in hospital per case, and percentage who died in hospital"></figure>
+      <p class="note">In-hospital deaths only. Remote crashes may have more deaths before reaching hospital, which this data cannot show.</p>
+    </section>
+
+    <section class="chapter" id="first-nations">
+      <h2>26% of First Nations patients live in remote areas</h2>
+      <p>26% of First Nations patients live in remote Australia, against 2% of Non-Indigenous patients: longer distances, fewer footpaths, and a long way to a trauma hospital.</p>
+      <figure class="chart" data-chart="fnRemoteness" aria-label="Two stacked bars comparing First Nations and Non-Indigenous patients by remoteness area: major cities, regional and remote"></figure>
+    </section>
+
+    <section class="chapter" id="road-conditions">
+      <h2>More often hurt with no other vehicle involved</h2>
+      <p>A third of First Nations patients were hurt with no other vehicle involved (34%, against 26%), and more hit a fixed object (18% against 14%). That points to road conditions rather than other drivers.</p>
+      <figure class="chart" data-chart="fnHit" aria-label="Two stacked bars comparing what First Nations and Non-Indigenous patients collided with"></figure>
+      <p class="note">2011–2021 combined, shown as shares because the two groups differ about twentyfold in size. Small counts suppressed for privacy are left out.</p>
+    </section>
+
+    <section class="chapter" id="nt">
+      <h2>In the Northern Territory, most crashes involve no other vehicle</h2>
+      <p>In the NT the most common crash involves no other vehicle at all (43%). In Victoria, nearly half of patients collided with a car or van.</p>
+      <figure class="chart" data-chart="stateHit" aria-label="Stacked bars for each state and territory showing what injured road users collided with, sorted by the share involving a car or van"></figure>
+      <p class="note">2018–2021 only: NSW (from 2017) and Victoria (from 2012) changed how they count, so earlier years are not comparable. Shares, not rates per person.</p>
+    </section>
+
+    <section class="chapter" id="options">
+      <h2>Policy options</h2>
+      <p class="action"><strong>Safer remote and regional roads.</strong> Fund footpaths and lighting in remote towns, safer road edges and barriers on long rural roads, and faster access to trauma care. Plan these with First Nations communities.</p>
+      <p class="note">Policy options are informed by the data; the data cannot show whether they will work. Evaluate any pilot before scaling it.</p>
+    </section>
+
+    <div class="chapter next"><a class="btn" href="index.html">Back to the brief</a></div>
+  </main>
+
+  <footer class="site-footer"><p>© 2026 · COS30045 Data Visualisation · Data: BITRE · A policy selection from the <a href="../index.html">full analysis</a></p></footer>
+  <div class="tooltip" role="status" aria-live="polite" hidden></div>
+
+  <script src="../js/lib/d3.v7.min.js"></script>
+  <script type="module" src="../js/main.js"></script>
+</body>
+</html>

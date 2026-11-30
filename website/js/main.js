@@ -10,6 +10,7 @@ import { draw as hit } from './charts/hit.js';
 import { draw as deadliest } from './charts/deadliest.js';
 import * as states from './charts/states.js';
 import * as fn from './charts/firstNations.js';
+import { draw as burden } from './charts/burden.js';
 
 // chart name (data-chart attribute) -> [draw function, CSV file produced by KNIME]
 const CHARTS = {
@@ -29,11 +30,13 @@ const CHARTS = {
   fnRoadUser: [fn.drawRoadUser, 'fn_road_user.csv'],
   fnHit: [fn.drawHit, 'fn_counterparty.csv'],
   fnAge: [fn.drawAge, 'fn_age.csv'],
+  burden: [burden, 'road_user.csv'],
 };
 
 const cache = new Map();
 const load = file => {
-  if (!cache.has(file)) cache.set(file, d3.csv(`data/${file}`, d3.autoType));
+  // relative to this script, so pages in policy/ load data too
+  if (!cache.has(file)) cache.set(file, d3.csv(new URL(`../data/${file}`, import.meta.url).href, d3.autoType));
   return cache.get(file);
 };
 

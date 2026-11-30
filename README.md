@@ -37,6 +37,10 @@ The charts load CSV files, which browsers block when a page is opened straight f
 | States | `states.html` | Road user, age 65+ and what they hit, by state (2018–2021 shares) | `state_road_user`, `state_age`, `state_counterparty` |
 | Remote areas | `remote.html` | First Nations vs Non-Indigenous: remoteness, road user, what they hit, age | `fn_remoteness`, `fn_road_user`, `fn_counterparty`, `fn_age` |
 | Take action | `recommendations.html` | Recommendations linked to the charts, and the data's limits | — |
+| Policy brief | `policy/index.html` | Hospital days by road user (new `burden` chart), three priorities, how the selection was made, limits | `road_user`, `by_year` |
+| Policy: older people & walking | `policy/older-walking.html` | Reuses shares, deadliest, ageChange, stateAge | `age_sex`, `road_user_age`, `year_age`, `state_age` |
+| Policy: cycling | `policy/cycling.html` | Reuses indexLines, bubble, hit, stateRoadUser | `year_road_user`, `road_user`, `road_user_counterparty`, `state_road_user` |
+| Policy: regional & remote | `policy/regional.html` | Reuses remoteness, fnRemoteness, fnHit, stateHit | `remoteness`, `fn_remoteness`, `fn_counterparty`, `state_counterparty` |
 | Data Download | `download.html` | Download links for every CSV and source workbook | all |
 
 ## Folder layout

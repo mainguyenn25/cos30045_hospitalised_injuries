@@ -45,6 +45,7 @@ a { color: inherit; }
   display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; position: relative;
 }
 .logo { font: 800 clamp(1.5rem, 3.4vw, 2.5rem)/1 var(--sans); letter-spacing: -0.045em; text-decoration: none; }
+.sub-logo { font: 500 0.75rem/1 var(--mono); letter-spacing: 0; vertical-align: middle; margin-left: 0.4rem; color: var(--ink-2); }
 .site-nav { display: flex; gap: 1rem; font: 600 0.85rem/1 var(--sans); padding-top: 0.5rem; }
 .site-nav a {
   padding: 0.25rem 0; text-decoration: underline; text-underline-offset: 4px;
@@ -68,6 +69,20 @@ a { color: inherit; }
 .hero { max-width: 56rem; margin: 0 auto; text-align: center; padding: clamp(2rem, 6vw, 3.5rem) 0 2.5rem; }
 .hero h1, .page-hero h1 { font: 400 clamp(2.1rem, 7vw, 4.25rem)/1.05 var(--serif); letter-spacing: -0.02em; margin: 0 0 1.25rem; }
 .hero p { font-size: clamp(1rem, 2vw, 1.1rem); margin: 0 auto 1.75rem; max-width: 46rem; }
+/* Policy brief hero: message headline, two actions, three headline figures */
+.hero-band { background: linear-gradient(var(--sky), var(--cream)); padding-bottom: clamp(2rem, 6vw, 4rem); }
+.hero-band h1 { text-wrap: balance; }
+.hero-band .hero { max-width: 62rem; padding-top: clamp(3rem, 9vw, 6rem); }
+.hero .eyebrow { font: 500 0.8rem/1 var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-2); margin: 0 auto 1.25rem; }
+.hero-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; }
+.btn.ghost { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 2px var(--ink); }
+.btn.ghost:hover { background: var(--ink); color: #fff; }
+.hero-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: clamp(2.5rem, 6vw, 4rem) 0 0; padding-top: 1.75rem; border-top: 2px solid var(--ink); }
+.hero-stats div { display: flex; flex-direction: column-reverse; }
+.hero-stats dd { margin: 0; font: 800 clamp(1.6rem, 4.6vw, 3rem)/1 var(--sans); letter-spacing: -0.03em; }
+.hero-stats dt { font: 400 clamp(0.85rem, 1.6vw, 1rem)/1.3 var(--serif); color: var(--ink-2); margin-top: 0.4rem; }
+.hero .hero-source { font: 400 0.8rem/1.4 var(--sans); color: var(--muted); margin: 1rem 0 0; }
+@media (max-width: 34rem) { .hero-stats { grid-template-columns: 1fr; text-align: left; } }
 .page-hero { max-width: var(--chart-col); margin: 0 auto; padding: clamp(2rem, 6vw, 4rem) 0 0; }
 .page-hero p { max-width: var(--text-col); margin: 0; }
 
