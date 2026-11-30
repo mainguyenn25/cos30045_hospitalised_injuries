@@ -7,6 +7,7 @@ import { draw as indexLines } from './charts/indexLines.js';
 import { draw as ageChange } from './charts/ageChange.js';
 import { draw as remoteness } from './charts/remoteness.js';
 import { draw as hit } from './charts/hit.js';
+import { draw as deadliest } from './charts/deadliest.js';
 import * as states from './charts/states.js';
 import * as fn from './charts/firstNations.js';
 
@@ -20,6 +21,7 @@ const CHARTS = {
   ageChange: [ageChange, 'year_age.csv'],
   remoteness: [remoteness, 'remoteness.csv'],
   hit: [hit, 'road_user_counterparty.csv'],
+  deadliest: [deadliest, 'road_user_age.csv'],
   stateRoadUser: [states.drawRoadUser, 'state_road_user.csv'],
   stateAge: [states.drawAge, 'state_age.csv'],
   stateHit: [states.drawHit, 'state_counterparty.csv'],
