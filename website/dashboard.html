@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard · After the Crash</title>
+  <meta name="description" content="Filter cyclist road crash hospitalisations by year, age, sex and remoteness, against all other road users.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=Inter+Tight:wght@400;600;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%2323272b%27/%3E%3Cpath d=%27M16 4v6M16 13v6M16 22v6%27 stroke=%27%23f2c230%27 stroke-width=%273%27 stroke-linecap=%27round%27/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dash-page">
+  <div class="top plain">
+    <header class="site-header">
+      <a class="logo" href="index.html">After the Crash <small class="sub-logo">Cyclists · for policymakers</small></a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span aria-hidden="true">+</span></button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="dashboard.html" aria-current="page">Dashboard</a>
+        <a href="actions.html">Actions</a>
+        <a href="download.html">Data</a>
+      </nav>
+    </header>
+
+  </div>
+  <main class="dash">
+    <form class="filters" id="filters" aria-label="Filters">
+      <label>From <select name="from"></select></label>
+      <label>To <select name="to"></select></label>
+      <label>Age <select name="age"></select></label>
+      <label>Sex <select name="sex"><option value="All">All</option><option value="Male">Male</option><option value="Female">Female</option></select></label>
+      <label>Area <select name="area"></select></label>
+      <button type="reset">Reset</button>
+      <p class="legend-inline"><span class="sw cy"></span>Cyclists <span class="sw ot"></span>All other road users</p>
+    </form>
+    <section class="kpis" aria-label="Key figures for the current filters" aria-live="polite">
+      <div><p class="v" id="kpi-hosp">–</p><p id="kpi-hosp-sub"></p></div>
+      <div><p class="v" id="kpi-change">–</p><p id="kpi-change-sub"></p></div>
+      <div><p class="v" id="kpi-died">–</p><p id="kpi-died-sub"></p></div>
+      <div><p class="v" id="kpi-days">–</p><p id="kpi-days-sub"></p></div>
+    </section>
+    <div class="grid">
+      <section class="panel" id="trend">
+        <header><div><h2>Growth since the first year</h2><p>Index: first selected year = 100</p></div><button type="button" class="table-btn" data-table-toggle="trend" aria-pressed="false">Table</button></header>
+        <figure class="chart" data-panel="trend" aria-label="Growth since the first year"></figure>
+        <p class="note" id="trend-note"></p>
+      </section>
+      <section class="panel" id="hit">
+        <header><div><h2>What hit them</h2><p>Share of cases, injured vs died</p></div><button type="button" class="table-btn" data-table-toggle="hit" aria-pressed="false">Table</button></header>
+        <figure class="chart" data-panel="hit" aria-label="What hit them"></figure>
+        <p class="note" id="hit-note"></p>
+      </section>
+      <section class="panel" id="who">
+        <header><div><h2>Who is hurt</h2><p>Click an age to filter</p></div><button type="button" class="table-btn" data-table-toggle="who" aria-pressed="false">Table</button></header>
+        <figure class="chart" data-panel="who" aria-label="Who is hurt"></figure>
+        <p class="note">Death rates 2011–2019 only; blank where fewer than 200 cases. Age bands differ in width.</p>
+      </section>
+      <section class="panel" id="where">
+        <header><div><h2>Where</h2><p>Cyclists as a share of all patients</p></div><button type="button" class="table-btn" data-table-toggle="where" aria-pressed="false">Table</button></header>
+        <figure class="chart" data-panel="where" aria-label="Where"></figure>
+        <p class="note">Shares, not rates per person: a high share can mean more people cycle there. State data (2018–21) cannot be split by age, sex or area.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer"><p>© 2026 · COS30045 Data Visualisation · Data: BITRE, hospitalised injuries from road crashes 2011–2021 · In-hospital deaths only</p></footer>
+  <div class="tooltip" role="status" aria-live="polite" hidden></div>
+  <script src="js/lib/d3.v7.min.js"></script>
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/dashboard.js"></script>
+</body>
+</html>
