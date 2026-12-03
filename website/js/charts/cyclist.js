@@ -67,7 +67,7 @@ export function drawHit(el, bars) {
   const x = d3.scaleLinear().domain([0, 100]).range([0, w]);
   bars.forEach((b, i) => {
     const y0 = i * (barH + gap) + (i >= 2 ? groupGap - gap : 0);
-    const bg = g.append('g').attr('opacity', b.base ? 0.5 : 1);
+    const bg = g.append('g'); // full colour for the baseline too (fading broke WCAG 1.4.11); its grey label and the gap mark it as context
     bg.append('text').attr('class', b.base ? 'label-2' : 'label-strong').attr('x', -10).attr('y', y0 + barH / 2 + 5).attr('text-anchor', 'end')
       .text(b.label);
     if (!b.n) { bg.append('text').attr('class', 'label-2').attr('x', 0).attr('y', y0 + barH / 2 + 5).text('No cases'); return; }
@@ -165,7 +165,7 @@ export function drawWhere(el, { areas, states, nat }, { area, onPick }) {
     .attr('cursor', d => (d.kind === 'area' ? 'pointer' : null));
   r.append('text').attr('class', d => (d.kind === 'area' && d.name === area ? 'label-strong' : 'label')).attr('x', -8)
     .attr('y', bh / 2 + 5).attr('text-anchor', 'end').text(d => d.name);
-  r.append('path').attr('fill', CY()).attr('fill-opacity', d => (d.kind === 'area' ? 1 : 0.7)).attr('d', d => hbar(0, x(d.share), 0, bh));
+  r.append('path').attr('fill', CY()).attr('d', d => hbar(0, x(d.share), 0, bh));
   r.append('text').attr('class', 'label-2').attr('x', d => x(d.share) + 5).attr('y', bh / 2 + 5).text(d => pct(d.share, 0));
   r.append('rect').attr('x', d => -col[d.kind].labelW).attr('width', d => col[d.kind].labelW + barW + 40).attr('y', -3).attr('height', rowH)
     .attr('fill', 'transparent')

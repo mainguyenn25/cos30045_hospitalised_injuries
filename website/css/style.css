@@ -21,7 +21,7 @@
   --death: #c62f3a;      /* deaths / the point of each chart */
   --male: #2a78d6;
   --female: #eb6834;
-  --ru-1: #1baf7a; --ru-2: #eda100; --ru-3: #e87ba4; --ru-4: #008300; --ru-5: #6250d6;
+  --ru-1: #15946a; --ru-2: #b87d00; /* darkened to pass 3:1 on --surface (3.61, 3.31) with ink labels >= 4.5:1 */ --ru-3: #e87ba4; --ru-4: #008300; --ru-5: #6250d6;
 
   --sans: "Inter Tight", "Helvetica Neue", Arial, sans-serif;
   --serif: "Source Serif 4", Georgia, serif;
