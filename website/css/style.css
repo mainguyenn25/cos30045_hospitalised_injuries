@@ -15,9 +15,9 @@
   --sun: #fbf03f;        /* footer */
   --ink: #111315;
   --ink-2: #4e555b;
-  --muted: #7a8188;
+  --muted: #676d74;      /* small text; 5.23:1 on white, 4.93:1 on --surface (WCAG AA needs 4.5:1) */
   --grid: #e3e3df;
-  --context: #a3a9ae;    /* de-emphasised marks */
+  --context: #878d93;    /* de-emphasised marks; 3.16:1 on --surface (WCAG 1.4.11 needs 3:1) */
   --death: #c62f3a;      /* deaths / the point of each chart */
   --male: #2a78d6;
   --female: #eb6834;
