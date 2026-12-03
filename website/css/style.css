@@ -1,3 +1,9 @@
+/*
+  style.css: all styling for the site: colour palette, layout grid, header and nav, dashboard panels, tooltip, tables.
+  GenAI: written with Claude (Anthropic, Claude Code, model Claude Opus 5.5), directed, reviewed and tested by the team. Every number shown comes from the BITRE workbooks via the CSVs in data/ (data/README.md says how each is made); the AI did not invent data.
+  Prompt summary: "restyle to the team template"; "one-screen dashboard at 1440x900 that stacks on phones"; "colour-blind-safe palette".
+  Accessibility: visible focus outlines (:focus-visible); animations off under prefers-reduced-motion; layout reflows to one column on small screens.
+*/
 :root {
   --paper: #ffffff;      /* page */
   --surface: #faf8f3;    /* chart surface */

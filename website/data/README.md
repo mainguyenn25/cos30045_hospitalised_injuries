@@ -23,9 +23,9 @@ Checks: in `road_user_age.csv`, Pedestrian 75+ = 3,344 cases, 205 deaths (6.13%)
 
 | File | Page | Made with | Columns |
 |---|---|---|---|
-| `cyclist_detail.csv` | Dashboard | **Stand-in:** `eda/build_cyclist_csv.py`. Replace with a KNIME export | Calendar year, Road user, Age group, Sex, ABS remoteness area, What they hit, Count of cases, Died_cases, Hospitalisations, Bed days |
+| `cyclist_detail.csv` | Dashboard | KNIME (Hospitalisation Injury Publication box) | Calendar year, ABS remoteness area, Age group, Sex, Road user, What they hit, Count of cases, Died_cases, Hospitalisations, Bed days |
 
-KNIME steps to replace it: common start (Excel Reader `raw` → Row Filter Traffic → Missing Value `Died_cases` = 0) → Rule Engine `Road user` = `"Pedal cyclist"` if Pedal cyclist, else `"All others"` → Rule Engine `What they hit` (the same 10 → 5 mapping as `road_user_counterparty.csv`) → Rule Engine `Sex` (Male, Female, else `Missing`) → GroupBy the six key columns; Sum of the 4 measures → CSV Writer. Checks: Hospitalisations total 410,884; Pedal cyclist 2011 = 5,391, 2021 = 8,163; car or van = 21% of cyclist cases and 51% of cyclist deaths. Once the KNIME file matches, delete the script.
+KNIME steps: common start (Excel Reader `raw` → Row Filter Traffic → Missing Value `Died_cases` = 0) → Rule Engine `What they hit` (copy of the 10 → 5 mapping used for `road_user_counterparty.csv`) → Rule Engine `Road user` = `"Pedal cyclist"` if Pedal cyclist, else `"All others"` (replace column) → Rule Engine `Sex` (Male, Female, else `Missing`; replace column) → GroupBy the six key columns; Sum of the 4 measures → CSV Writer. Checks: Hospitalisations total 410,884; Pedal cyclist 2011 = 5,391, 2021 = 8,163; car or van = 21% of cyclist cases and 51% of cyclist deaths.
 
 ## State and First Nations files
 
