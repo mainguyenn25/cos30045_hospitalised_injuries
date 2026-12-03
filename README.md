@@ -28,16 +28,16 @@ The charts load CSV files, which browsers block when a page is opened straight f
 
 ## Pages
 
-| Page | File | Charts | Data |
+The site follows one topic, **cyclists, for policymakers**. Cyclists are always green; every other road user is one grey baseline.
+
+| Page | File | What it shows | Data |
 |---|---|---|---|
-| Home | `index.html` | Headline numbers | `by_year.csv` |
-| Trends | `trends.html` | Yearly trend, road users indexed to 2011, change by age | `by_year`, `year_road_user`, `year_age` |
-| Who | `who.html` | Age and sex pyramid, share of cases vs deaths by age | `age_sex` |
-| How & where | `how-where.html` | Road users bubble chart, what they hit, remoteness | `road_user`, `road_user_counterparty`, `remoteness` |
-| States | `states.html` | Road user, age 65+ and what they hit, by state (2018–2021 shares) | `state_road_user`, `state_age`, `state_counterparty` |
-| Remote areas | `remote.html` | First Nations vs Non-Indigenous: remoteness, road user, what they hit, age | `fn_remoteness`, `fn_road_user`, `fn_counterparty`, `fn_age` |
-| Take action | `recommendations.html` | Recommendations linked to the charts, and the data's limits | — |
-| Data Download | `download.html` | Download links for every CSV and source workbook | all |
+| Home | `index.html` | Hero and three key findings, each linking to a preset dashboard view | — |
+| Dashboard | `dashboard.html` | Filters (years, age, sex, area), 4 KPIs, and 4 linked panels: growth, what hit them, who, where. Each panel has a Table toggle. Filters are kept in the URL, e.g. `dashboard.html?age=65-74` | `cyclist_detail`, `state_road_user` |
+| Actions | `actions.html` | Four actions for government, each linked to the dashboard view behind it, plus the data's limits | — |
+| Data | `download.html` | Downloads, source, method and limits | `cyclist_detail`, `state_road_user` |
+
+The earlier pages (trends, who, how & where, states, remote areas, take action) were removed in the cyclist rebuild. They are in git history before this change. Their CSVs are still in `website/data/`.
 
 ## Folder layout
 

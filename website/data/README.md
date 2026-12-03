@@ -19,6 +19,14 @@ The 4 measures are `Count of cases`, `Died_cases`, `Hospitalisations` and `Bed d
 
 Checks: in `road_user_age.csv`, Pedestrian 75+ = 3,344 cases, 205 deaths (6.13%). Hospitalisations across `by_year.csv` add up to 410,884, and Died_cases to 2,129. In `age_sex.csv`, the 75+ row has Male+Count of cases = 12,967.
 
+## Cyclist dashboard file
+
+| File | Page | Made with | Columns |
+|---|---|---|---|
+| `cyclist_detail.csv` | Dashboard | KNIME (Hospitalisation Injury Publication box) | Calendar year, ABS remoteness area, Age group, Sex, Road user, What they hit, Count of cases, Died_cases, Hospitalisations, Bed days |
+
+KNIME steps: common start (Excel Reader `raw` → Row Filter Traffic → Missing Value `Died_cases` = 0) → Rule Engine `What they hit` (copy of the 10 → 5 mapping used for `road_user_counterparty.csv`) → Rule Engine `Road user` = `"Pedal cyclist"` if Pedal cyclist, else `"All others"` (replace column) → Rule Engine `Sex` (Male, Female, else `Missing`; replace column) → GroupBy the six key columns; Sum of the 4 measures → CSV Writer. Checks: Hospitalisations total 410,884; Pedal cyclist 2011 = 5,391, 2021 = 8,163; car or van = 21% of cyclist cases and 51% of cyclist deaths.
+
 ## State and First Nations files
 
 These come from two more BITRE workbooks. Their `raw` sheets hold five tables side by side, so each KNIME branch reads one table with Excel Reader (Range by column and row; header row 2), then String to Number (`n.p.` → missing), Column Renamer and GroupBy (Sum). Blank cells are counts suppressed for privacy, not zeros.

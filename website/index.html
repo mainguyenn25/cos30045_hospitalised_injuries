@@ -1,94 +1,72 @@
 <!doctype html>
+<!--
+  Home page: hero and three key findings, each linking to a preset dashboard view. Prompt summary: "a hero with the main finding and three finding cards that open the dashboard on the evidence".
+  GenAI: written with Claude (Anthropic, Claude Code, model Claude Opus 5.5), directed, reviewed and tested by the team. Every number shown comes from the BITRE workbooks via the CSVs in data/ (data/README.md says how each is made); the AI did not invent data.
+  Accessibility: semantic landmarks (header, nav, main, footer), labelled nav with aria-current, lang="en".
+-->
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>After the Crash</title>
-  <meta name="description" content="Hospitalised injuries from road crashes in Australia, 2011–2021.">
+  <title>After the Crash · Cyclist injuries in Australia</title>
+  <meta name="description" content="Cyclist hospitalisations rose 51% in a decade, and crashes with cars cause half of cyclist deaths in hospital. A data brief for Australian policymakers.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=Inter+Tight:wght@400;600;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%2323272b%27/%3E%3Cpath d=%27M16 4v6M16 13v6M16 22v6%27 stroke=%27%23f2c230%27 stroke-width=%273%27 stroke-linecap=%27round%27/%3E%3C/svg%3E">
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-  <div class="top">
+<body class="">
+  <div class="top hero-band">
     <header class="site-header">
-      <a class="logo" href="index.html">After the Crash</a>
+      <a class="logo" href="index.html">After the Crash <small class="sub-logo">Cyclists · for policymakers</small></a>
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span aria-hidden="true">+</span></button>
       <nav class="site-nav" id="site-nav" aria-label="Main">
         <a href="index.html" aria-current="page">Home</a>
-        <a href="trends.html">Trends</a>
-        <a href="who.html">Who</a>
-        <a href="how-where.html">How &amp; where</a>
-        <a href="states.html">States</a>
-        <a href="remote.html">Remote areas</a>
-        <a href="recommendations.html">Take action</a>
-        <a href="download.html">Data Download</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="actions.html">Actions</a>
+        <a href="download.html">Data</a>
       </nav>
     </header>
-
     <section class="hero">
-      <h1>Hospitalised Injuries from Road Crashes in Australia</h1>
-      <p>Analyse and visualise trends related to hospitalised injuries from road traffic accidents in Australia, 2011 to 2021</p>
-      <a class="btn" href="#problem">Explore the Context</a>
-    </section>
-    <div class="hero-photo">
-      <img src="images/hero.webp" alt="Light trails from traffic on a city freeway at night, with the Perth skyline behind" onerror="this.remove()">
-    </div>
-  </div>
-
-  <main>
-    <section class="problem" id="problem">
-      <h2>Problem Statement and Objectives</h2>
-      <ol>
-        <li><h3>Background</h3><p>Road traffic accidents are a major public health concern in Australia, causing thousands of hospitalisations each year and creating a burden on society.</p></li>
-        <li><h3>Motivation</h3><p>Although road fatalities receive considerable attention, non-fatal road traffic injuries affect a much larger number of people and impose a burden on the healthcare system.</p></li>
-        <li><h3>Audiences</h3><p>Policymakers, road safety agencies, researchers, and members of the public who want to explore trends in road traffic injury hospitalisations across Australia.</p></li>
-        <li><h3>Purpose of Visualisation</h3><p>The aim is to critically analyse and visualise trends related to hospitalised injuries from road traffic accidents in Australia.</p></li>
-      </ol>
-      <a class="btn" href="trends.html">Explore the data</a>
-    </section>
-
-    <section class="discover">
-      <h2>Discover the Data</h2>
-      <div class="cards">
-        <a class="card" href="trends.html">
-          <h3>Trends over time</h3>
-          <p>How hospitalisations changed from 2011 to 2021, by road user and age.</p>
-          <p class="stat"><span data-stat="hosp">410,884</span><small>people hospitalised in eleven years</small></p>
-        </a>
-        <a class="card" href="who.html">
-          <h3>Who gets hurt</h3>
-          <p>Age and sex of the people admitted, and who is most likely to die.</p>
-          <p class="stat">29%<small>of in-hospital deaths are people aged 75+</small></p>
-        </a>
-        <a class="card" href="how-where.html">
-          <h3>How and where</h3>
-          <p>Road users, what they collided with, and city versus country crashes.</p>
-          <p class="stat">1 in 4<small>in-hospital deaths is a pedestrian</small></p>
-        </a>
-        <a class="card" href="states.html">
-          <h3>States and territories</h3>
-          <p>Where cyclists, older patients and car collisions are most common.</p>
-          <p class="stat">37%<small>of ACT patients are cyclists</small></p>
-        </a>
-        <a class="card" href="remote.html">
-          <h3>Remote communities</h3>
-          <p>How First Nations peoples’ injuries differ, and why where people live matters.</p>
-          <p class="stat">1 in 4<small>First Nations patients lives in a remote area</small></p>
-        </a>
-        <a class="card" href="recommendations.html">
-          <h3>Take action</h3>
-          <p>What the data suggests for businesses and governments.</p>
-          <p class="stat">3<small>recommendations, each tied to the evidence</small></p>
-        </a>
+      <p class="eyebrow">Road crash hospital data · Australia 2011–2021 · for policymakers</p>
+      <h1>Cyclist injuries rose 51% in a decade. Half of cyclist deaths involve a car.</h1>
+      <p>Cyclists are the fastest-growing group of road crash patients. This site follows them only: who is hurt, what hit them, where, and what governments can do.</p>
+      <div class="hero-actions">
+        <a class="btn" href="dashboard.html">Open the dashboard</a>
+        <a class="btn ghost" href="actions.html">See the actions</a>
       </div>
+    </section>
+  </div>
+  <main class="home">
+    <section class="findings" aria-label="Key findings">
+      <a class="finding" href="dashboard.html">
+        <p class="big">+51%</p>
+        <h2>Fastest growth</h2>
+        <p>Cyclist hospitalisations went from 5,391 in 2011 to 8,163 in 2021. All other road users grew 9%.</p>
+        <span class="go">Trend view</span>
+      </a>
+      <a class="finding" href="dashboard.html#hit">
+        <p class="big">51%</p>
+        <h2>of cyclist deaths involve a car</h2>
+        <p>Cars and vans are behind 21% of cyclist injuries but 51% of cyclist deaths in hospital (63 of 124).</p>
+        <span class="go">Crash partner view</span>
+      </a>
+      <a class="finding" href="dashboard.html?age=65-74">
+        <p class="big">×3.1</p>
+        <h2>older riders</h2>
+        <p>Cyclists aged 65–74 in hospital tripled from 2011 to 2021, and 75+ grew ×3.3. Their in-hospital death rates are the highest of any cyclists.</p>
+        <span class="go">Age 65–74 view</span>
+      </a>
+    </section>
+    <section class="home-context">
+      <p>Cyclists rarely die once in hospital: 0.19%, against 0.70% for all other road users (2011–2019). The case for action is the rising number of injuries and the cost of car crashes, not the overall death rate.</p>
+      <p class="note">Patterns, not causes. Counts and shares, not rates per person or per trip. Deaths are in-hospital only, and death rates stop at 2019 because 2020–21 deaths look incomplete.</p>
     </section>
   </main>
 
-  <footer class="site-footer"><p>© 2026 · COS30045 Data Visualisation · Data: BITRE</p></footer>
-
+  <footer class="site-footer"><p>© 2026 · COS30045 Data Visualisation · Data: BITRE, hospitalised injuries from road crashes 2011–2021 · In-hospital deaths only</p></footer>
+  <div class="tooltip" role="status" aria-live="polite" hidden></div>
   <script src="js/lib/d3.v7.min.js"></script>
   <script type="module" src="js/main.js"></script>
 </body>

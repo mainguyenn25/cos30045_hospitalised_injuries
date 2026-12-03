@@ -1,3 +1,8 @@
+// common.js: helpers every chart uses (number formats, responsive SVG frame, bar shapes, the one tooltip).
+// GenAI: written with Claude (Anthropic, Claude Code, model Claude Opus 5.5), directed, reviewed and tested by the team. Every number shown comes from the BITRE workbooks via the CSVs in data/ (data/README.md says how each is made); the AI did not invent data.
+// Prompt summary: "make a shared tooltip that fades and never leaves the screen"; "size each SVG to its container so charts redraw on resize";
+// "respect reduced motion"; "bars rounded at the data end only".
+// Accessibility: SVGs get role=img and an aria-label; the tooltip is an aria-live region; ms() turns animation off for prefers-reduced-motion.
 // Shared helpers for every chart. d3 is loaded globally from js/lib/d3.v7.min.js.
 export const d3 = window.d3;
 
