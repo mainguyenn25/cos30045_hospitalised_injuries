@@ -222,6 +222,29 @@ main.story { position: relative; padding: 0 1rem 4rem; }
 .btn.ghost:hover { background: var(--ink); color: #fff; }
 
 .home, .wide, .dash { max-width: var(--wide); margin: 0 auto; padding: clamp(1.5rem, 4vw, 2.5rem) 1rem 3rem; }
+.home > .chapter#trend {
+  max-width: none; display: grid; grid-template-columns: minmax(0, 1fr) minmax(13rem, 0.3fr);
+  grid-template-areas: "filters filters" "chart kpis"; align-items: center; column-gap: 1rem;
+}
+.home #filters { grid-area: filters; }
+.home > .chapter#trend > svg { grid-area: chart; display: block; width: 100%; min-width: 0; height: auto; font-family: var(--sans); }
+.home .annual-kpis { grid-area: kpis; display: grid; gap: 0.75rem; }
+.home .annual-kpi { background: var(--surface); border-radius: 12px; padding: 1rem 1.1rem; }
+.home .annual-kpi-label { margin: 0; font: 600 0.9rem/1.2 var(--sans); color: var(--ink-2); }
+.home .annual-kpi-value { margin: 0.35rem 0 0; font: 800 clamp(1.6rem, 3vw, 2.4rem)/1.1 var(--sans); letter-spacing: -0.03em; }
+.home .annual-kpi-note { margin: 0; font-size: 0.85rem; line-height: 1.4; color: var(--ink-2); }
+.home #trend .tick text { fill: var(--ink-2); font-size: 18px; }
+.home #trend .x-label, .home #trend .y-label, .home #trend .percentage-label {
+  fill: var(--ink); font-size: 24px; font-weight: 600;
+}
+.home #filters { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 1rem; }
+.home #filters .filter {
+  font: 600 1rem/1 var(--sans); color: var(--ink); background: var(--surface);
+  border: 1px solid var(--grid); border-radius: 999px; padding: 0.7rem 1.1rem;
+  cursor: pointer; transition: background-color 0.2s, color 0.2s, border-color 0.2s, transform 0.2s;
+}
+.home #filters .filter:hover { border-color: var(--asphalt); transform: translateY(-1px); }
+.home #filters .filter.active { color: #fff; background: var(--asphalt); border-color: var(--asphalt); }
 .findings { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem; }
 .finding { display: flex; flex-direction: column; gap: 0.4rem; text-decoration: none; background: var(--surface); border: 2px solid var(--ink);
   border-radius: 12px; padding: 1.25rem 1.25rem 1rem; transition: transform 0.2s; }
@@ -232,6 +255,11 @@ main.story { position: relative; padding: 0 1rem 4rem; }
 .finding .go { margin-top: auto; padding-top: 0.6rem; font: 500 0.78rem/1 var(--mono); }
 .finding .go::after { content: " →"; }
 .home-context { max-width: var(--text-col); margin: 2rem auto 0; }
+@media (max-width: 52rem) {
+  .home > .chapter#trend { grid-template-columns: minmax(0, 1fr); grid-template-areas: "filters" "chart" "kpis"; }
+  .home .annual-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .home .annual-kpi-note { grid-column: 1 / -1; }
+}
 
 /* Dashboard */
 .dash { padding-top: 0.75rem; }

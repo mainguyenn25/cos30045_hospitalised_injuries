@@ -1,11 +1,3 @@
-// cyclist.js: draws the four dashboard panels with D3 (growth lines, what-hit-them stacked bars, who-is-hurt bars and dots, where bars).
-// GenAI: written with Claude (Anthropic, Claude Code, model Claude Opus 5.5), directed, reviewed and tested by the team. Every number shown comes from the BITRE workbooks via the CSVs in data/ (data/README.md says how each is made); the AI did not invent data.
-// Prompt summary: "index the trend to the first selected year = 100"; "100% stacked bars for injured vs died, cyclists vs all others";
-// "male/female bars by age next to a death-rate dot plot, click an age to filter"; "cyclist share by remoteness and by state with an Australia line";
-// "cyclists always green, everyone else grey".
-// Accessibility: values are written on or next to marks and repeated in tooltips and the Table view, so meaning never rests on colour alone.
-// Cyclist dashboard panels. Each draw(el, data, ctx) renders into el and returns { head, rows } for the table toggle.
-// Cyclists are always green; the "All others" baseline is always grey.
 import { d3, css, fmt, frame, hbar, showTip, hideTip, row, pct, AGES } from '../common.js';
 
 const CY = () => css('--ru-4');
