@@ -1,44 +1,44 @@
-# Chart data
+# Dashboard data
 
-Every CSV here is a KNIME CSV Writer output. Keep the file names and column names; the charts read them exactly.
+The dashboard currently uses the two CSV files listed below. Keep their file
+names and column headers unchanged; `website/js/dashboard.js` reads them
+directly.
 
-Every branch starts the same way: Excel Reader (sheet `raw`) → Row Filter (`Cause of injury` = `Traffic`) → Missing Value (`Died_cases` = 0).
+| File | Used for | Columns |
+|---|---|---|
+| `cyclist_detail.csv` | Trend, what-they-hit, age/sex, and remoteness charts; dashboard KPIs | `Calendar year`, `ABS remoteness area`, `Age group`, `Sex`, `Road user`, `What they hit`, `Count of cases`, `Died_cases`, `Hospitalisations`, `Bed days` |
+| `state_road_user.csv` | State comparison in the Where chart | `calendar year`, `road user`, `state`, `hospitalisation`, `bed days excluding died` |
 
-| File | Chart | KNIME after the common start | Columns |
-|---|---|---|---|
-| `by_year.csv` | hero numbers, trend | GroupBy `Calendar year`; Sum of the 4 measures | Calendar year, Count of cases, Died_cases, Hospitalisations, Bed days |
-| `age_sex.csv` | pyramid, deaths dot plot | GroupBy `Age group`+`Sex` → Pivot (group `Age group`, pivot `Sex`, Sum) → drop intersex columns → drop `Missing` age row | Age group, Female+Count of cases, Female+Died_cases, Female+Bed days, Male+… |
-| `road_user.csv` | bubble chart | GroupBy `Road user`; Sum of the 4 measures → Math Formula `Died %` | Road user, Count of cases, Died_cases, Hospitalisations, Bed days, Died % |
-| `year_road_user.csv` | index lines | GroupBy `Calendar year`+`Road user`; Sum of Hospitalisations (no Pivot) | Calendar year, Road user, Hospitalisations |
-| `year_age.csv` | age change bars | GroupBy `Calendar year`+`Age group`; Sum of Hospitalisations (no Pivot) | Calendar year, Age group, Hospitalisations |
-| `road_user_age.csv` | deadliest heat grid | Row Filter (`Calendar year` ≤ 2019 and `Road user` matches `Car driver\|Motorcyclist\|Pedal cyclist\|Pedestrian`) → GroupBy `Age group`+`Road user`; Sum of `Count of cases`, `Died_cases` → Math Formula `Died %` = `$Died_cases$ / $Count of cases$ * 100` | Age group, Road user, Count of cases, Died_cases, Died % |
-| `remoteness.csv` | remoteness bars | GroupBy `ABS remoteness area`; Sum of the 4 measures → Math Formula `Days per case` → Math Formula `Died %` | ABS remoteness area, Count of cases, Died_cases, Hospitalisations, Bed days, Days per case, Died % |
-| `road_user_counterparty.csv` | "What they hit" | GroupBy `Road user`+`Counterparty` → Row Filter (car driver, motorcyclist, pedal cyclist, pedestrian) → Rule Engine (10 counterparties → 5 `What they hit` groups) → GroupBy → Joiner with per-road-user totals → Math Formula `Cases %`, `Deaths %` | Road user, What they hit, Count of cases, Died_cases, Sum(Count of cases), Sum(Died_cases), Cases %, Deaths % |
+## `cyclist_detail.csv`
 
-The 4 measures are `Count of cases`, `Died_cases`, `Hospitalisations` and `Bed days`. In CSV Writer, write the column header and leave out row IDs.
+This KNIME output is made from the BITRE Hospitalisation Injury Publication
+workbook. The workflow reads the `raw` sheet, keeps traffic injuries, fills
+missing `Died_cases` with zero, groups counterparties into the five `What they
+hit` categories, groups road users as `Pedal cyclist` or `All others`, and
+groups the measures by year, remoteness area, age group, sex, road user, and
+what they hit.
 
-Checks: in `road_user_age.csv`, Pedestrian 75+ = 3,344 cases, 205 deaths (6.13%). Hospitalisations across `by_year.csv` add up to 410,884, and Died_cases to 2,129. In `age_sex.csv`, the 75+ row has Male+Count of cases = 12,967.
+The four measures are case count, deaths, hospitalisations, and bed days. The
+dashboard uses `Hospitalisations` for the yearly trend and headline
+hospitalised counts. Other views use `Count of cases` and `Died_cases` as
+appropriate.
 
-## Cyclist dashboard file
+Checks: total hospitalisations are 410,884; cyclist hospitalisations are 5,391
+in 2011 and 8,163 in 2021. Among cyclists, cars and vans account for 21% of
+cases and 51% of deaths.
 
-| File | Page | Made with | Columns |
-|---|---|---|---|
-| `cyclist_detail.csv` | Dashboard | KNIME (Hospitalisation Injury Publication box) | Calendar year, ABS remoteness area, Age group, Sex, Road user, What they hit, Count of cases, Died_cases, Hospitalisations, Bed days |
+## `state_road_user.csv`
 
-KNIME steps: common start (Excel Reader `raw` → Row Filter Traffic → Missing Value `Died_cases` = 0) → Rule Engine `What they hit` (copy of the 10 → 5 mapping used for `road_user_counterparty.csv`) → Rule Engine `Road user` = `"Pedal cyclist"` if Pedal cyclist, else `"All others"` (replace column) → Rule Engine `Sex` (Male, Female, else `Missing`; replace column) → GroupBy the six key columns; Sum of the 4 measures → CSV Writer. Checks: Hospitalisations total 410,884; Pedal cyclist 2011 = 5,391, 2021 = 8,163; car or van = 21% of cyclist cases and 51% of cyclist deaths.
+This KNIME output comes from the BITRE state workbook. The source workbook's
+`raw` sheet contains several tables; this file is built from the state by road
+user table. Road users are grouped as Car, Motorcyclist, Cyclist, Pedestrian,
+and Other. Values such as `n.p.` are treated as missing, so blank counts in
+the CSV are suppressed values and should not be interpreted as measured
+zeros.
 
-## State and First Nations files
+The Where chart aggregates state hospitalisations for 2018–2021 and compares
+each state's cyclist share with the national share for the same period. This
+state data is fixed and is not affected by the dashboard filters. The period
+starts in 2018 because NSW (2017) and Victoria (2012) changed how they count.
 
-These come from two more BITRE workbooks. Their `raw` sheets hold five tables side by side, so each KNIME branch reads one table with Excel Reader (Range by column and row; header row 2), then String to Number (`n.p.` → missing), Column Renamer and GroupBy (Sum). Blank cells are counts suppressed for privacy, not zeros.
-
-| File | Page | Source columns | Columns |
-|---|---|---|---|
-| `state_road_user.csv` | States | state workbook, H–N; Rule Engine groups road users into Car, Motorcyclist, Cyclist, Pedestrian, Other (incl. suppressed) | calendar year, road user, state, hospitalisation, bed days excluding died |
-| `state_age.csv` | States | state workbook, X–AD (`8-16` written as `08-16` for sorting) | calendar year, age group, state, hospitalisation, bed_days_ex_died |
-| `state_counterparty.csv` | States | state workbook, AF–AL; Rule Engine → Car/van, Fixed object, No other vehicle, Other | calendar year, counterparty, state, hospitalisation, bed_days_ex_died |
-| `fn_remoteness.csv` | Remote areas | First Nations workbook, Y–AE | Calendar year, First Nations status, ABS remoteness area, Hospitalisations, Bed days |
-| `fn_road_user.csv` | Remote areas | First Nations workbook, I–O | Calendar year, First Nations status, Road user, Hospitalisations, Bed days |
-| `fn_counterparty.csv` | Remote areas | First Nations workbook, AG–AM | Calendar year, First Nations status, Counterparty, Hospitalisations, Bed days |
-| `fn_age.csv` | Remote areas | First Nations workbook, A–G | Calendar year, First Nations status, Age group, Hospitalisations, Bed days |
-
-The States charts use 2018–2021 only, because NSW (2017) and Victoria (2012) changed how they count. Checks: `state_road_user.csv` totals 402,643 and 2011 NSW Car = 5,285; `fn_age.csv` 2011 First Nations rows add up to 1,167.
+Check: the 2011 NSW Car hospitalisation count is 5,285.

@@ -1,12 +1,4 @@
-// dashboard.js: the dashboard's state and data logic. Loads the CSVs, applies the filters, works out KPIs and each panel's numbers, keeps filters in the URL.
-// GenAI: written with Claude (Anthropic, Claude Code, model Claude Opus 5.5), directed, reviewed and tested by the team. Every number shown comes from the BITRE workbooks via the CSVs in data/ (data/README.md says how each is made); the AI did not invent data.
-// Prompt summary: "rebuild the site as one cyclist dashboard for policymakers: year, age, sex and area filters, 4 KPIs and 4 linked panels";
-// "keep filters in the URL so the Actions page can link to a view"; "add a Table toggle to each panel"; "stop death rates at 2019 and hide rates under 200 cases";
-// "treat URL values as untrusted and fall back to defaults".
-// Accessibility: every chart has a Table view (Table button, aria-pressed); KPIs are an aria-live region; filters are native labelled selects,
-// so everything a chart click does can also be done from the keyboard.
-// Cyclist dashboard: one filter state drives the KPIs and four linked panels. Filters live in the URL (?from=&to=&age=&sex=&area=)
-// so the Actions page can link to a ready-made view.
+
 import { d3, fmt, pct, AGES } from './common.js';
 import { drawTrend, drawHit, drawWho, drawWhere } from './charts/cyclist.js';
 
@@ -84,7 +76,7 @@ Promise.all([
         return { label, base, n: sum(rs, k), v: Object.fromEntries(HITS.map(h => [h, sum(rs.filter(d => d.hit === h), k)])) };
       };
       const bars = [bar('Cyclists · injured', true, 'cases'), bar('Cyclists · died', true, 'died'),
-        bar('All others · injured', false, 'cases', true), bar('All others · died', false, 'died', true)];
+      bar('All others · injured', false, 'cases', true), bar('All others · died', false, 'died', true)];
       const deaths = bars[1].n;
       $('#hit-note').textContent = `Based on ${fmt(deaths)} cyclist death${deaths === 1 ? '' : 's'} in hospital${deaths < 30 ? ': too few for reliable shares' : ''}. In-hospital deaths only.`;
       return drawHit(el, bars);
@@ -93,8 +85,10 @@ Promise.all([
       const base = rows.filter(d => keep(d, ['age']));
       const ages = AGES.map(age => {
         const cy = base.filter(d => d.cyclist && d.age === age);
-        return { age, male: sum(cy.filter(d => d.sex === 'Male'), 'cases'), female: sum(cy.filter(d => d.sex === 'Female'), 'cases'),
-          died: sum(cy.filter(d => d.year <= LAST_DEATH_YEAR), 'died'), rate: rate(cy), otRate: rate(base.filter(d => !d.cyclist && d.age === age)) };
+        return {
+          age, male: sum(cy.filter(d => d.sex === 'Male'), 'cases'), female: sum(cy.filter(d => d.sex === 'Female'), 'cases'),
+          died: sum(cy.filter(d => d.year <= LAST_DEATH_YEAR), 'died'), rate: rate(cy), otRate: rate(base.filter(d => !d.cyclist && d.age === age))
+        };
       });
       return drawWho(el, ages, { age: f.age, sex: f.sex, onPick: v => set({ age: v }) });
     },
@@ -113,8 +107,7 @@ Promise.all([
     const el = document.querySelector(`[data-panel="${key}"]`);
     const spec = panels[key](el);
     if (showTable[key]) {
-      el.innerHTML = `<div class="table-wrap"><table class="data-table"><thead><tr>${spec.head.map(h => `<th>${h}</th>`).join('')}</tr></thead><tbody>${
-        spec.rows.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+      el.innerHTML = `<div class="table-wrap"><table class="data-table"><thead><tr>${spec.head.map(h => `<th>${h}</th>`).join('')}</tr></thead><tbody>${spec.rows.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
     }
   }
 

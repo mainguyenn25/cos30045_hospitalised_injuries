@@ -5,22 +5,29 @@
   Accessibility: semantic landmarks (header, nav, main, footer), labelled nav with aria-current, lang="en".
 -->
 <html lang="en">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>After the Crash · Cyclist injuries in Australia</title>
-  <meta name="description" content="Cyclist hospitalisations rose 51% in a decade, and crashes with cars cause half of cyclist deaths in hospital. A data brief for Australian policymakers.">
+  <meta name="description"
+    content="Cyclist hospitalisations rose 51% in a decade, and crashes with cars cause half of cyclist deaths in hospital. A data brief for Australian policymakers.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=Inter+Tight:wght@400;600;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%2323272b%27/%3E%3Cpath d=%27M16 4v6M16 13v6M16 22v6%27 stroke=%27%23f2c230%27 stroke-width=%273%27 stroke-linecap=%27round%27/%3E%3C/svg%3E">
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=Inter+Tight:wght@400;600;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap"
+    rel="stylesheet">
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%2323272b%27/%3E%3Cpath d=%27M16 4v6M16 13v6M16 22v6%27 stroke=%27%23f2c230%27 stroke-width=%273%27 stroke-linecap=%27round%27/%3E%3C/svg%3E">
   <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body class="">
   <div class="top hero-band">
     <header class="site-header">
       <a class="logo" href="index.html">After the Crash <small class="sub-logo">Cyclists · for policymakers</small></a>
-      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span aria-hidden="true">+</span></button>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span
+          aria-hidden="true">+</span></button>
       <nav class="site-nav" id="site-nav" aria-label="Main">
         <a href="index.html" aria-current="page">Home</a>
         <a href="dashboard.html">Dashboard</a>
@@ -31,7 +38,8 @@
     <section class="hero">
       <p class="eyebrow">Road crash hospital data · Australia 2011–2021 · for policymakers</p>
       <h1>Cyclist injuries rose 51% in a decade. Half of cyclist deaths involve a car.</h1>
-      <p>Cyclists are the fastest-growing group of road crash patients. This site follows them only: who is hurt, what hit them, where, and what governments can do.</p>
+      <p>Cyclists are the fastest-growing group of road crash patients. This site follows them only: who is hurt, what
+        hit them, where, and what governments can do.</p>
       <div class="hero-actions">
         <a class="btn" href="dashboard.html">Open the dashboard</a>
         <a class="btn ghost" href="actions.html">See the actions</a>
@@ -39,6 +47,20 @@
     </section>
   </div>
   <main class="home">
+    <section class="chapter" id="trend">
+      <div id="filters"></div>
+      <aside class="annual-kpis" aria-label="Annual totals, 2011 to 2021">
+        <div class="annual-kpi">
+          <p class="annual-kpi-label">Total cases</p>
+          <p class="annual-kpi-value" id="annual-total-cases">–</p>
+        </div>
+        <div class="annual-kpi">
+          <p class="annual-kpi-label">Total died cases</p>
+          <p class="annual-kpi-value" id="annual-died-cases">–</p>
+        </div>
+      </aside>
+    </section>
+
     <section class="findings" aria-label="Key findings">
       <a class="finding" href="dashboard.html">
         <p class="big">+51%</p>
@@ -52,22 +74,31 @@
         <p>Cars and vans are behind 21% of cyclist injuries but 51% of cyclist deaths in hospital (63 of 124).</p>
         <span class="go">Crash partner view</span>
       </a>
-      <a class="finding" href="dashboard.html?age=65-74">
+      <a class="finding" href="dashboard.html?age=75%2B#who">
         <p class="big">×3.1</p>
         <h2>older riders</h2>
-        <p>Cyclists aged 65–74 in hospital tripled from 2011 to 2021, and 75+ grew ×3.3. Their in-hospital death rates are the highest of any cyclists.</p>
-        <span class="go">Age 65–74 view</span>
+        <p>Cyclists aged 65–74 in hospital tripled from 2011 to 2021, and 75+ grew ×3.3. Their in-hospital death rates
+          are the highest of any cyclists.</p>
+        <span class="go">Age 75+ view</span>
       </a>
     </section>
     <section class="home-context">
-      <p>Cyclists rarely die once in hospital: 0.19%, against 0.70% for all other road users (2011–2019). The case for action is the rising number of injuries and the cost of car crashes, not the overall death rate.</p>
-      <p class="note">Patterns, not causes. Counts and shares, not rates per person or per trip. Deaths are in-hospital only, and death rates stop at 2019 because 2020–21 deaths look incomplete.</p>
+      <p>Cyclists rarely die once in hospital: 0.19%, against 0.70% for all other road users (2011–2019). The case for
+        action is the rising number of injuries and the cost of car crashes, not the overall death rate.</p>
+      <p class="note">Patterns, not causes. Counts and shares, not rates per person or per trip. Deaths are in-hospital
+        only, and death rates stop at 2019 because 2020–21 deaths look incomplete.</p>
     </section>
   </main>
 
-  <footer class="site-footer"><p>© 2026 · COS30045 Data Visualisation · Data: BITRE, hospitalised injuries from road crashes 2011–2021 · In-hospital deaths only</p></footer>
+  <footer class="site-footer">
+    <p>© 2026 · COS30045 Data Visualisation · Data: BITRE, hospitalised injuries from road crashes 2011–2021 ·
+      In-hospital deaths only</p>
+  </footer>
   <div class="tooltip" role="status" aria-live="polite" hidden></div>
-  <script src="js/lib/d3.v7.min.js"></script>
+  <script src="https://d3js.org/d3.v7.min.js"></script>
   <script type="module" src="js/main.js"></script>
+  <script src="js/loaddata.js"></script>
+  <script src="js/charts/annual.js"></script>
 </body>
+
 </html>
